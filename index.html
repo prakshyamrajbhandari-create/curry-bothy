@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The Curry Bothy</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+ header {
+  background-image: url("header-bg.jpg");
+  background-size: cover;
+  background-position: center 5%;
+  background-repeat: no-repeat;
+
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+ .hero {
+  background-image: url("bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  height: 100vh;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  font-size: 48px;
+  font-weight: 900;
+  color: white;
+  text-align: center;
+  text-shadow: 4px 4px 12px rgba(0, 0, 0, 0.8);
+}
+
+
+.hero h1 {
+  font-size: 70px;
+  font-weight: 900;
+  color: #d4b483;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+/* ===== Chef Section ===== */
+.chef-section {
+  padding: 40px;
+}
+
+.chef-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.chef-image img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+.chef-text {
+  max-width: 600px;
+}
+
+/* ===== Gallery Section ===== */
+.gallery-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;   /* MAKES IT SQUARE */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.jpg" alt="The Curry Bothy Logo" style="width:200px;">
+  <h1>The Curry Bothy</h1>
+  <p>From the Himalayas to the Highlands</p>
+  <nav>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+  <div class="line1">Welcome to</div>
+  <div class="line2">The Curry Bothy</div>
+</div>
+
+</div>
+
+
+<section id="menu">
+  <h2>Our Menu</h2>
+  <div class="menu-item">🍕 Margherita Pizza – $10</div>
+  <div class="menu-item">🍔 Classic Burger – $8</div>
+  <div class="menu-item">🍝 Creamy Pasta – $9</div>
+  <div class="menu-item">🥗 Fresh Salad – $6</div>
+</section>
+
+<section id="about">
+  <h2>About The Curry Bothy</h2>
+  <p>
+    The Curry Bothy is a unique dining experience that brings together
+    the rich, warming flavours of the Himalayas and the hearty traditions
+    of the Scottish Highlands.
+  </p>
+  <p>
+    Inspired by mountain kitchens and family recipes, our dishes are made
+    with fresh ingredients, aromatic spices, and a love for comfort food.
+    Whether you’re here for a quick bite or a long meal with friends,
+    we aim to make you feel right at home.
+  </p>
+</section>
+
+<section id="chef" class="chef-section">
+  <div class="chef-container">
+
+    <div class="chef-image">
+      <img src="chef.jpg" alt="Head Chef">
+    </div>
+
+    <div class="chef-text">
+      <h2>About the Chef</h2>
+
+      <p>
+        Our Head Chef is a degree-qualified culinary professional with over
+        18 years of international experience across the United Kingdom,
+        Australia, and Norway.
+      </p>
+
+      <p>
+        He has led kitchens in luxury hotels, fine-dining restaurants, and
+        high-volume establishments, with a strong focus on seasonal menus,
+        local produce, and creative presentation.
+      </p>
+
+      <p>
+        At The Curry Bothy, the chef brings together Himalayan warmth,
+        modern technique, and a passion for honest, comforting food,
+        creating dishes that reflect both tradition and innovation.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+  <h2>Gallery</h2>
+
+  <div class="gallery-grid">
+    <img src="food1.jpg" alt="Dish 1">
+    <img src="food2.jpg" alt="Dish 2">
+    <img src="food3.jpg" alt="Dish 3">
+    <img src="food4.jpg" alt="Dish 4">
+    <img src="food5.jpg" alt="Dish 5">
+    <img src="food6.jpg" alt="Dish 6">
+    <img src="food7.jpg" alt="Dish 7">
+    <img src="food8.jpg" alt="Dish 8">
+    <img src="food9.jpg" alt="Dish 9">
+    <img src="food10.jpg" alt="Dish 10">
+    <img src="food11.jpg" alt="Dish 11">
+
+    </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 C36 Vinayak Colony, Bhaisepati,Lalitpur</p>
+  <p>📞 9779851181497</p>
+  <p>⏰ Open: 10 AM – 10 PM</p>
+</section>
+
+<footer>
+  © 2026 THE CURRY BOTHY
+</footer>
+
+</body>
+</html>
